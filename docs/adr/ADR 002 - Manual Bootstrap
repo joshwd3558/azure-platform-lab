@@ -1,0 +1,19 @@
+# ADR-0002: [Manual Boostrap]
+
+* **Date:** 2026-12-13
+* **Status:** Accepted
+
+## Context
+What is the problem or situation driving this decision? Include relevant constraints, requirements, and background.
+Whether to add a bootstrap/ folder to handle the initial setup or whether to do it manually
+
+## Decision
+While bootstrapping offers clear benefits including automation and consistency across environments. This is going to be a single subscription project.
+Effectively using resource groups in-lieu of subscriptions to isolation workloads.
+
+## Alternatives Considered
+* **[Bootstrap]:** Quick initial setup for a single subscription environment. 
+
+## Consequences
+* **Good:** Very quick initital setup
+* **Bad / Trade-offs:** Bootstrapping is repeatable and version controlled across envs.
