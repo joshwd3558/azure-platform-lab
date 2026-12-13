@@ -1,0 +1,21 @@
+# ADR-003: [Deploy resources to FRC over UKS]
+
+* **Date:** 2026-12-13
+* **Status:** Accepted
+
+## Context
+I originally debated to deploy lab resources in UK South. However there are long-term ongoing capacity issues in the UK.
+This lab holds no personal, client or sensitive data and as such - data residency is not a constraint.
+
+## Decision
+Deploy all lab resources including TF state storage accounts in FRC
+
+## Alternatives Considered
+* **[UK South]:** Frequent capacity issues.
+* **[UK West]:** Frequent capacity issues.
+* **[West Europe]:** Larger region, less capacity issues, slightly higher RTT/latency.
+* **[France Central]:** Large region, availability zones, less capacity issues.
+
+## Consequences
+* **Good:** No capacity issues.
+* **Bad / Trade-offs:** Slightly higher latency than UK but not running critical workloads so not an issue.
